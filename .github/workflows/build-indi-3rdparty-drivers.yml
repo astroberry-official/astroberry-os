@@ -42,4 +42,5 @@ jobs:
           cd build/deb_indi-3rdparty-drivers && \
           sed -i "s/(2.2.0)/(2.2.5)/g" debian/changelog && \
           sed -i "s/UNRELEASED/stable/g" debian/changelog && \
+          sed -i "s/libnutclient2t64 (=/libnutclient2t64 (>=/g" debian/indi-3rdparty-drivers.substvars && \
           fakeroot debian/rules binary
