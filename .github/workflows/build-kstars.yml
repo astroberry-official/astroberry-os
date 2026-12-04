@@ -20,7 +20,7 @@ jobs:
       - name: Get KStars Sources
         run: |
           if [ -d kstars ]; then rm -rf kstars; fi
-          git clone --depth 1 --branch stable-3.8.3 https://invent.kde.org/education/kstars.git
+          git clone --depth 1 --branch stable-3.8.5 https://invent.kde.org/education/kstars.git
 
       - name: Install KStars Dependencies
         run: |
