@@ -61,7 +61,7 @@ RUN apt-get install -y \
 # Kstars dependencies
 RUN apt-get install -y \
     qt6-base-dev qt6-declarative-dev qt6-multimedia-dev qt6-positioning-dev libqt6svg6-dev qt6-websockets-dev qt6-datavis3d-dev qtkeychain-qt6-dev libqt6sql6-sqlite \
-    libkf6doctools-dev libkf6config-dev libkf6guiaddons-dev libkf6i18n-dev libkf6newstuff-dev libkf6notifications-dev libkf6xmlgui-dev libkf6plotting-dev \
+    libkf6doctools-dev libkf6config-dev libkf6guiaddons-dev libkf6dbusaddons-dev libkf6i18n-dev libkf6newstuff-dev libkf6notifications-dev libkf6xmlgui-dev libkf6plotting-dev \
     libkf6crash-dev libkf6notifyconfig-dev libeigen3-dev zlib1g-dev libcfitsio-dev libnova-dev wcslib-dev libraw-dev libgsl-dev phonon4qt6-backend-vlc \
     libsecret-1-dev libxisf-dev libcurl4-gnutls-dev libopencv-dev libopencv-imgproc-dev libopencv-calib3d-dev libopencv-imgcodecs-dev \
     libopencv-photo-dev libopencv-video-dev
