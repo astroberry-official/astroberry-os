@@ -34,4 +34,5 @@ jobs:
           echo "usr/bin/*" >> debian/libstellarsolver.install && \
           echo "usr/share/applications/*" >> debian/libstellarsolver.install && \
           echo "usr/share/icons/*" >> debian/libstellarsolver.install && \
+          sed -i "s/Sat, 24 June 2026/Wed, 24 Jun 2026/g" debian/changelog && \
           fakeroot debian/rules binary
